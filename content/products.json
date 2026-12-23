@@ -1,0 +1,117 @@
+{
+  "products": [
+    {
+      "id": "cargador",
+      "name": "Cargador",
+      "category": "Accesorios para celulares",
+      "price": 17900,
+      "image": "/productos/cargador.jpg"
+    },
+    {
+      "id": "cable",
+      "name": "Cable para iPhone",
+      "category": "Accesorios para celulares",
+      "price": 8900,
+      "specs": [
+        "Calidad AAA+"
+      ],
+      "image": "/productos/cable.jpg"
+    },
+    {
+      "id": "aro-de-luz-tripode",
+      "name": "Aro de luz + trípode",
+      "category": "Accesorios para celulares",
+      "price": 37900,
+      "image": "/productos/aro-de-luz-tripode.jpg",
+      "featured": true
+    },
+    {
+      "id": "airpods",
+      "name": "AirPods Pro Gen 2",
+      "category": "Audio y tecnología",
+      "price": 0,
+      "consult": true,
+      "specs": [
+        "Con cancelación de ruido",
+        "Sonido envolvente"
+      ],
+      "image": "/productos/airpods.jpg",
+      "featured": true
+    },
+    {
+      "id": "joysticks-ps5",
+      "name": "2 Joysticks PS5 DualSense",
+      "category": "Gaming y entretenimiento",
+      "price": 0,
+      "consult": true,
+      "specs": [
+        "Calidad original Sony",
+        "Conexión inalámbrica",
+        "Compatibles con PS5"
+      ],
+      "image": "/productos/joysticks.jpg",
+      "featured": true
+    },
+    {
+      "id": "silla-gamer",
+      "name": "Silla Gamer Sherenwood GC22RJNG",
+      "category": "Gaming y entretenimiento",
+      "price": 0,
+      "consult": true,
+      "image": "/productos/silla-gamer.jpg",
+      "featured": true
+    },
+    {
+      "id": "hidrogel-x10",
+      "name": "Combo x10 armas de hidrogel",
+      "category": "Gaming y entretenimiento",
+      "price": 0,
+      "consult": true,
+      "specs": [
+        "Carga mediante USB",
+        "Depósito superior para las bolitas",
+        "Diseño camuflado azul y negro",
+        "Uso recreativo con protección ocular"
+      ],
+      "image": "/productos/hidrogel.jpg"
+    },
+    {
+      "id": "combo-nuvoh",
+      "name": "Combo herramientas NUVOH",
+      "category": "Hogar y herramientas",
+      "price": 0,
+      "consult": true,
+      "description": "El combo incluye:",
+      "specs": [
+        "1 set de herramientas NUVOH de 46 piezas",
+        "1 motosierra NUVOH",
+        "1 taladro NUVOH"
+      ],
+      "image": "/productos/herramientas-nuvoh.jpg"
+    },
+    {
+      "id": "combo-limpieza",
+      "name": "Combo limpieza",
+      "category": "Hogar y herramientas",
+      "price": 0,
+      "consult": true,
+      "description": "El combo incluye:",
+      "specs": [
+        "1 hidrolavadora inalámbrica AKRO 48V",
+        "1 aspiradora Vacuum CY-107"
+      ],
+      "image": "/productos/combo-limpieza.jpg"
+    },
+    {
+      "id": "perfumes",
+      "name": "Perfumes importados",
+      "category": "Perfumes",
+      "price": 0,
+      "consult": true,
+      "specs": [
+        "100% originales"
+      ],
+      "image": "/productos/perfumes.jpg"
+    }
+  ]
+}

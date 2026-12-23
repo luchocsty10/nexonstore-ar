@@ -1,0 +1,30 @@
+{
+  "whatsapp": "5493476214326",
+  "email": "nexonstore2020@gmail.com",
+  "instagram": "https://www.instagram.com/nexon.store",
+  "hours": "Lunes a sábado de 10 a 18 h",
+  "legal": "",
+  "owner": {
+    "name": "",
+    "cuit": "",
+    "address": ""
+  },
+  "christmasEnds": "2026-12-25T23:59:59-03:00",
+  "offerEnds": "2026-12-25T23:59:59-03:00",
+  "shipping": {
+    "free": [
+      {
+        "from": 2200,
+        "to": 2200,
+        "label": "Zona cercana"
+      }
+    ],
+    "paid": []
+  },
+  "policies": {
+    "envios": "Zonas cercanas: envío gratis. Zonas lejanas: enviamos por Andreani o Vía Cargo, con un costo adicional que se abona aparte según el destino. Ingresá tu código postal en el estimador de envío para saber qué te corresponde. Antes de despachar te confirmamos el costo exacto por WhatsApp.",
+    "pagos": "Coordinamos el pago por WhatsApp al confirmar tu pedido. En ese momento te informamos los medios de pago disponibles.",
+    "garantia": "Garantía de 10 días corridos desde que recibís el producto, por fallas de fábrica. No cubre golpes, humedad, mal uso ni intervención de terceros. Esta garantía se brinda sin perjuicio de los derechos que te reconoce la Ley de Defensa del Consumidor.",
+    "cambios": "Aceptamos cambios por falla de fábrica dentro de los 10 días corridos de recibido el producto. El producto debe volver tal como fue entregado: en el mismo estado, con su embalaje original y todos sus accesorios. Si no vuelve en esas condiciones, no podemos aceptar el cambio. Para iniciarlo, escribinos por WhatsApp. Además, en compras a distancia podés ejercer el derecho de arrepentimiento dentro de los 10 días corridos de recibido el producto, desde el botón de arrepentimiento del pie de página."
+  }
+}

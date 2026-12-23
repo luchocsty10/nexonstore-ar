@@ -1,0 +1,93 @@
+# Panel de administración (Decap CMS). Guarda los cambios en GitHub y Netlify republica el sitio.
+backend:
+  name: github
+  repo: TU-USUARIO/nexon-store   # CAMBIAR: tu usuario de GitHub / nombre del repositorio
+  branch: main
+
+locale: es
+media_folder: public/productos
+public_folder: /productos
+
+collections:
+  - name: productos
+    label: Productos
+    editor:
+      preview: false
+    files:
+      - name: lista
+        label: Lista de productos
+        file: content/products.json
+        fields:
+          - label: Productos
+            name: products
+            widget: list
+            label_singular: producto
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Código interno, name: id, widget: string, hint: "Sin espacios ni tildes y único. Ej.: cargador-20w" }
+              - { label: Nombre, name: name, widget: string }
+              - { label: Categoría, name: category, widget: string, hint: "Escribila igual que en los demás productos para que se agrupen (ej.: Accesorios para celulares)." }
+              - { label: Precio actual, name: price, widget: number, value_type: int, min: 0, hint: "En pesos. Dejá 0 si el producto es a consultar." }
+              - { label: Precio anterior, name: oldPrice, widget: number, value_type: int, min: 0, required: false, hint: "SOLO si es un precio real al que vendiste antes. Si es mayor al actual, aparece tachado y el producto entra en Ofertas." }
+              - { label: A consultar por WhatsApp, name: consult, widget: boolean, default: false, hint: "Activalo si no querés mostrar precio ni vender por carrito." }
+              - { label: Stock, name: stock, widget: number, value_type: int, min: 0, required: false, hint: "Si lo dejás vacío no se limita. Con 0 aparece Sin stock." }
+              - { label: Destacado, name: featured, widget: boolean, default: false, hint: "Se muestran los primeros 4 destacados arriba de todo." }
+              - { label: Marca, name: brand, widget: string, required: false }
+              - { label: Descripción, name: description, widget: text, required: false }
+              - { label: Características, name: specs, widget: list, required: false, hint: "Una por renglón. Ej.: Conexión inalámbrica" }
+              - { label: Foto, name: image, widget: image, required: false, hint: "Cuadrada o vertical, de unos 900 px de ancho y menos de 300 KB para que la página cargue rápido." }
+
+  - name: ajustes
+    label: Ajustes de la tienda
+    editor:
+      preview: false
+    files:
+      - name: tienda
+        label: Contacto, envíos y textos
+        file: content/settings.json
+        fields:
+          - { label: WhatsApp, name: whatsapp, widget: string, hint: "Con código de país, solo números. Ej.: 5493476214326" }
+          - { label: Email, name: email, widget: string }
+          - { label: Instagram (enlace), name: instagram, widget: string }
+          - { label: Horario de atención, name: hours, widget: string }
+          - { label: Texto legal del pie de página, name: legal, widget: string, required: false, hint: "Razón social y CUIT." }
+          - label: Datos del titular (Términos y condiciones)
+            name: owner
+            widget: object
+            fields:
+              - { label: Nombre o razón social, name: name, widget: string, required: false }
+              - { label: CUIT, name: cuit, widget: string, required: false }
+              - { label: Domicilio, name: address, widget: string, required: false }
+          - { label: Fin de la portada navideña, name: christmasEnds, widget: string, hint: "Formato: 2026-12-25T23:59:59-03:00. Pasada esa fecha la portada vuelve a la normal." }
+          - { label: Fin de las ofertas, name: offerEnds, widget: string, hint: "Mismo formato. Se usa en la cuenta regresiva." }
+          - label: Envíos
+            name: shipping
+            widget: object
+            fields:
+              - label: Zonas con envío gratis
+                name: free
+                widget: list
+                label_singular: zona
+                summary: "{{fields.label}}: {{fields.from}} a {{fields.to}}"
+                fields:
+                  - { label: Nombre de la zona, name: label, widget: string, default: Zona cercana }
+                  - { label: Código postal desde, name: from, widget: number, value_type: int, min: 1000, max: 9499 }
+                  - { label: Código postal hasta, name: to, widget: number, value_type: int, min: 1000, max: 9499, hint: "Si es un solo código, repetí el mismo número." }
+              - label: Tarifas de envío con costo (opcional)
+                name: paid
+                widget: list
+                label_singular: tarifa
+                summary: "{{fields.carrier}}: {{fields.from}} a {{fields.to}}"
+                fields:
+                  - { label: Empresa, name: carrier, widget: string, hint: "Andreani o Vía Cargo" }
+                  - { label: Código postal desde, name: from, widget: number, value_type: int, min: 1000, max: 9499 }
+                  - { label: Código postal hasta, name: to, widget: number, value_type: int, min: 1000, max: 9499 }
+                  - { label: Costo estimado en pesos, name: price, widget: number, value_type: int, min: 0, hint: "Cargá solo valores reales de tu tarifa." }
+          - label: Textos de ayuda
+            name: policies
+            widget: object
+            fields:
+              - { label: Envíos, name: envios, widget: text }
+              - { label: Medios de pago, name: pagos, widget: text }
+              - { label: Garantía, name: garantia, widget: text }
+              - { label: Cambios y devoluciones, name: cambios, widget: text }
